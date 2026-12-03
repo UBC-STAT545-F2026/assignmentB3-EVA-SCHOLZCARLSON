@@ -1,0 +1,11 @@
+name: canada-daily-temp
+title:
+username: escholzc
+account: escholzc
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 18582816
+appGuid:
+bundleId: 12901908
+url: https://escholzc.shinyapps.io/canada-daily-temp/
+version: 1
