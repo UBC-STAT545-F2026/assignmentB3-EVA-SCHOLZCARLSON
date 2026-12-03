@@ -2,7 +2,7 @@
 
 Generative AI (ChatGPT) was used only for the following purpose:
 * Used when deploying the app. I ran into an error when deploying even though the app ran locally
-and couldn't find the solution on Stack Overflow.
+and couldn't find the solution on Stack Overflow. It helped me figure out how to have the dataset csv file included in the deployment.
 
 I affirm that Generative AI was not used to generate text, code, or comments for 
 my assessments.
