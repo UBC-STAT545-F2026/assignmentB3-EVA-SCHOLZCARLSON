@@ -1,7 +1,10 @@
 ## Reflection for assignment B3
 
-Generative AI was only used when deploying the app. I ran into an error when deploying even though the app ran locally
-and couldn't find the solution on Stack Overflow. Otherwise, I chose not to use generative AI since I wanted to fully 
+Generative AI (ChatGPT) was used only for the following purpose:
+* Used when deploying the app. I ran into an error when deploying even though the app ran locally
+and couldn't find the solution on Stack Overflow.
+
+Otherwise, I chose not to use generative AI since I wanted to fully 
 understand what code I was writing and because of the environmental impact. I also choose not to use AI since I don't
 want to get in the habit of not thinking for myself.
 
