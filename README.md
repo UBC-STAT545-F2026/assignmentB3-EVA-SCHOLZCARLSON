@@ -1,6 +1,6 @@
 ## README
 
-This Shiny app called canada-daily-temp is for plotting average daily temperature in Canadian cities for chosen dates between 2015 and 2026. 
+This Shiny app called **canada-daily-temp** is for plotting average daily temperature in Canadian cities for chosen dates between 2015 and 2026. 
 You can also find the temperature on a specific date by inputting a Magic Date.
 
 
